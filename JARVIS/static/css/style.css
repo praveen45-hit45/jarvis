@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at top, #12334a, #050b13 65%);
+    color: #e9faff;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app {
+    width: min(1050px, 94%);
+    margin: auto;
+}
+
+header {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #20465c;
+}
+
+.logo {
+    color: #5ce7ff;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.online {
+    font-size: 11px;
+    color: #8dffc5;
+    letter-spacing: 2px;
+}
+
+.online span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #50ffac;
+    border-radius: 50%;
+    margin-right: 7px;
+    box-shadow: 0 0 12px #50ffac;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 0 25px;
+}
+
+.orb {
+    width: 125px;
+    height: 125px;
+    margin: 0 auto 20px;
+    display: grid;
+    place-items: center;
+    border: 2px solid #4edfff;
+    border-radius: 50%;
+    box-shadow: 0 0 28px #12c9ff, inset 0 0 25px #12c9ff;
+    animation: pulse 3s infinite ease-in-out;
+}
+
+.orb-core {
+    width: 75px;
+    height: 75px;
+    border: 2px solid #a1f4ff;
+    border-radius: 50%;
+    box-shadow: 0 0 25px #4edfff;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.07); }
+}
+
+.hero h1 {
+    color: #70eaff;
+    font-size: 30px;
+}
+
+.hero p {
+    margin-top: 8px;
+    color: #9bb9c9;
+}
+
+.panel {
+    border: 1px solid #24536a;
+    border-radius: 15px;
+    background: rgba(5, 19, 30, 0.95);
+    overflow: hidden;
+    box-shadow: 0 0 35px #061d2b;
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #24536a;
+}
+
+.panel-heading h2 {
+    font-size: 16px;
+    color: #7deaff;
+}
+
+.chat-box {
+    height: 330px;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.message {
+    max-width: 85%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.bot {
+    align-self: flex-start;
+    background: #12364a;
+    border: 1px solid #245c77;
+}
+
+.user {
+    align-self: flex-end;
+    background: #07536b;
+    border: 1px solid #168eaa;
+}
+
+.toolbar {
+    display: flex;
+    gap: 9px;
+    padding: 15px;
+    border-top: 1px solid #24536a;
+}
+
+input, select, button {
+    font: inherit;
+}
+
+.toolbar input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    color: white;
+    background: #091b28;
+    border: 1px solid #28536b;
+    border-radius: 8px;
+    outline: none;
+}
+
+.toolbar input:focus {
+    border-color: #50dfff;
+}
+
+.toolbar select {
+    color: white;
+    background: #091b28;
+    border: 1px solid #28536b;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.toolbar button, .secondary {
+    padding: 10px 14px;
+    color: white;
+    background: #0c7894;
+    border: 1px solid #299db8;
+}
+
+.toolbar button:hover, .secondary:hover {
+    background: #0b9cba;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.secondary {
+    background: transparent;
+    border-color: #41677a;
+    color: #c0dbe7;
+}
+
+.voice-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 15px 15px;
+}
+
+#statusText {
+    color: #8eafbf;
+    font-size: 12px;
+}
+
+.commands {
+    padding: 22px 5px;
+}
+
+.commands h3 {
+    color: #72e8ff;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.command-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.command-list span {
+    padding: 8px 12px;
+    border: 1px solid #234a60;
+    border-radius: 20px;
+    color: #a9cbd9;
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    color: #668b9d;
+    font-size: 12px;
+    padding: 15px;
+}
+
+@media (max-width: 650px) {
+    .toolbar {
+        flex-wrap: wrap;
+    }
+
+    .toolbar input {
+        flex-basis: 100%;
+        order: -1;
+    }
+
+    .toolbar select {
+        flex: 1;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+}

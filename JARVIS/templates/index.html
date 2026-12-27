@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS Personal AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <div class="logo">J.A.R.V.I.S</div>
+            <div class="online"><span></span> SYSTEM ONLINE</div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="orb"><div class="orb-core"></div></div>
+                <h1>I'm JARVIS.</h1>
+                <p>Your personal AI assistant. At your service.</p>
+            </section>
+
+            <section class="panel">
+                <div class="panel-heading">
+                    <h2>Conversation</h2>
+                    <button id="clearBtn" class="secondary">Clear chat</button>
+                </div>
+
+                <div id="chatBox" class="chat-box" aria-live="polite">
+                    <div class="message bot">
+                        Hello! I am JARVIS. You can type or speak to me.
+                        Try saying "Open Chrome" or "Search Python tutorials".
+                    </div>
+                </div>
+
+                <div class="toolbar">
+                    <select id="language" aria-label="Voice language">
+                        <option value="en-IN">English</option>
+                        <option value="te-IN">తెలుగు</option>
+                    </select>
+
+                    <input id="messageInput" type="text"
+                           placeholder="Ask JARVIS anything..." autocomplete="off">
+
+                    <button id="micBtn" title="Voice input">🎙</button>
+                    <button id="sendBtn" class="send">Send</button>
+                </div>
+
+                <div class="voice-row">
+                    <button id="wakeBtn" class="secondary">Enable Hey JARVIS mode</button>
+                    <button id="stopBtn" class="secondary">Stop voice</button>
+                    <span id="statusText">Ready.</span>
+                </div>
+            </section>
+
+            <section class="commands">
+                <h3>Things you can ask</h3>
+                <div class="command-list">
+                    <span>Open Chrome</span>
+                    <span>Open YouTube</span>
+                    <span>Open Notepad</span>
+                    <span>Open Calculator</span>
+                    <span>Open VS Code</span>
+                    <span>Search Python tutorials</span>
+                    <span>What time is it?</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>JARVIS • Gemini AI • English & Telugu</footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
